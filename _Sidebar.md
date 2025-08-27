@@ -1,7 +1,7 @@
 # Penn Robotics Wiki
 
 ## Home
-- [[Home|Living Documentation]]
+- [[Home]]
 
 ## Onshape & CAD
 - [[Onshape Setup]]
