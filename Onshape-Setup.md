@@ -1,6 +1,6 @@
 # [MKCad](https://cad.onshape.com/appstore/apps/Manufacturers%20Models/6004ec5e83c40b107c183347)
 
-Get MKCad so you can access all FRC specific parts easily. These are all mass/material/appearance accurate, allowing for extremely easy accurate assembly creation.
+Get MKCad so you can access all FRC-specific parts easily. These are all mass/material/appearance accurate, allowing for extremely easy accurate assembly creation.
 
 # FeatureScripts
 
@@ -14,49 +14,38 @@ To install, follow the steps shown in this GIF:
 
 ## Document: `Julia's Featurescripts`
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/4490f033b69821f5722cc71d">3D Printed</a></summary>
+- <a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/4490f033b69821f5722cc71d">3D Printed</a>  
   Provides correct mass and simulation properties for 3D-printed parts.  
-  <video src="https://github.com/user-attachments/assets/e3ca66d0-e0a5-447b-b1f1-cd5ebb02df8f" controls loop autoplay muted width="600"></video>
-  </details>
+  ![3DPMass](https://github.com/user-attachments/assets/d45c1cb8-0b06-4971-a775-e61a2d7b2e03)
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/f59ee8c28530122eb7fa9f5c">Extrude Individual</a></summary>
+- <a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/f59ee8c28530122eb7fa9f5c">Extrude Individual</a>  
   Extrude multiple faces at once.  
-  <video src="https://github.com/user-attachments/assets/95ac3c3f-1369-4422-beb5-8b0c5d1d424f" controls loop autoplay muted width="600"></video>
-  </details>
+  ![extrudeIndividual](https://github.com/user-attachments/assets/dee0d01f-d9a3-4253-a1eb-de038fc76ff9)
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/be51a7d601bee5eb80c431ad">Fillet All Edges</a></summary>
+- <a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/be51a7d601bee5eb80c431ad">Fillet All Edges</a>  
   Click on faces → auto fillets all edges.  
-  <video src="https://github.com/user-attachments/assets/3b44203a-06de-4acc-a5d7-28229a2d4057" controls loop autoplay muted width="600"></video>
-  </details>
+  ![filletEdges](https://github.com/user-attachments/assets/84610fce-fd4d-404c-b41c-267b3e00e6e2)
+
 - [Gusset Generator](https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/w/1f1ebce01a3b8eb6fa102975/e/80b86b695b75c4dcf2be5a7f)  
-  Generates a gusset from a given set of holes. This should be used sparingly, as its quite intensive on Onshape parts.
+  Generates a gusset from a given set of holes. Use sparingly; intensive on parts.
 
 - [Isogrid Pattern](https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/0d7c22c952c5c2ee2cfb1e43)  
   Generates an isogrid pattern and (optionally) extrudes it. Often paired with **Part Lighten**.
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/w/1f1ebce01a3b8eb6fa102975/e/8db1f48368bdac821997185f">Shaft Generator</a></summary>
+- <a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/w/1f1ebce01a3b8eb6fa102975/e/8db1f48368bdac821997185f">Shaft Generator</a>  
   Generate common shaft types (½" hex, ½" round, ⅜") as well as custom ones.  
-  <video src="https://github.com/user-attachments/assets/7878c6a8-701c-468c-bac2-8df429053c69" controls loop autoplay muted width="600"></video>
-  </details>
+  ![shaftGenerator](https://github.com/user-attachments/assets/1dca384f-6c40-4564-943f-9212d086f0e5)
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/9d38ab00b89aa97b6c65b7b0">Spacer</a></summary>
+- <a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/9d38ab00b89aa97b6c65b7b0">Spacer</a>  
   Generate common spacer types (½" hex, ½" round, ⅜", 10-32, ¼-20, etc.).  
-  <video src="https://github.com/user-attachments/assets/367dce4e-89de-4765-8f07-270427d05a39" controls loop autoplay muted width="600"></video>
-  </details>
+  ![spacer](https://github.com/user-attachments/assets/afd70854-81ea-42c5-87a8-ecfaebb2f63a)
 
 - [Threads](https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/a4ba5988fe2d82851cee17d1/e/5e303420d66f4911c362508e)  
   Insert common threads (10-32, ¼-20, etc.) easily.
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/1d9814e7ff78c4f88411a2f8/e/7f62400703032fab9a7a3320">Tube Converter</a></summary>
+- <a href="https://cad.onshape.com/documents/95c00401c440b44ad8799ef5/v/1d9814e7ff78c4f88411a2f8/e/7f62400703032fab9a7a3320">Tube Converter</a>  
   Convert an extruded square into 2x1 or 1x1 tube with built-in patterns.  
-  <video src="https://github.com/user-attachments/assets/872b556a-d628-449a-80df-5515a5d293e3" controls loop autoplay muted width="600"></video>
-  </details>
+  ![tubeConverter](https://github.com/user-attachments/assets/b4f85d75-28c4-463b-8dfd-3e00c1a831d8)
 
 ---
 
@@ -76,16 +65,14 @@ To install, follow the steps shown in this GIF:
 ## Document: `2471 Featurescripts`
 
 - [Belt & Pulley Generation](https://cad.onshape.com/documents/028ca8fb10baf53e1f6fce96/v/821c8b51ed0953526b51926e/e/2a05bf271725b7afd76cabe0)  
-  Configurable pulley generation (for pulleys only).  
+  Configurable pulley generation.  
   - Pulley tooth count, offset, and fit adjustment  
   - Belt type selection  
   - Bore and flange options
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/028ca8fb10baf53e1f6fce96/v/821c8b51ed0953526b51926e/e/a8b9e45297aac9f5688c871d">Part Lighten</a></summary>
+- <a href="https://cad.onshape.com/documents/028ca8fb10baf53e1f6fce96/v/821c8b51ed0953526b51926e/e/a8b9e45297aac9f5688c871d">Part Lighten</a>  
   Add ribs, walls, fillets, and cut depths to lighten parts with high control.  
-  <video src="https://github.com/user-attachments/assets/7448ada3-b3b1-469a-93b3-cec7ef83d66e" controls loop autoplay muted width="600"></video>
-  </details>
+  ![part-lighten](https://github.com/user-attachments/assets/8561d4bd-0863-4485-9476-4d1b27ea7d5a)
 
 - [PolyBelt Gen](https://cad.onshape.com/documents/028ca8fb10baf53e1f6fce96/v/821c8b51ed0953526b51926e/e/58b8ca8604a2d9b511a1a877)  
   Belt generator. Straightforward.
@@ -104,11 +91,9 @@ To install, follow the steps shown in this GIF:
 
 ## Document: `Belt And Chain Gen`
 
-- <details>
-  <summary><a href="https://cad.onshape.com/documents/53c0b14cad92676c14e04e97/v/ba3d3c1c31ed90eb4540d8b5/e/59c07f39dcb84652c3dbbf0f">Belt and Chain Gen</a></summary>
+- <a href="https://cad.onshape.com/documents/53c0b14cad92676c14e04e97/v/ba3d3c1c31ed90eb4540d8b5/e/59c07f39dcb84652c3dbbf0f">Belt and Chain Gen</a>  
   Generate pulleys, double-sided belts, and chains for complex setups. Very in-depth customization.  
-  <video src="https://github.com/user-attachments/assets/14c0a46d-b91a-42a8-b426-4bdb85a3bef6" controls loop autoplay muted width="600"></video>
-  </details>
+  ![beltGen](https://github.com/user-attachments/assets/a0196b17-a023-43b9-9699-217610767755)
 
 ---
 
@@ -132,4 +117,5 @@ To install, follow the steps shown in this GIF:
   Generate sprockets (#25, #35, custom bores, etc.).
 
 ---
+
 **Updated Last:** 8/26/2025
