@@ -1,4 +1,4 @@
-# [[Penn Robotics Wiki]]
+# [[Penn Robotics Wiki|Home]]
 
 ## Onshape & CAD
 - [[Onshape Setup]]
